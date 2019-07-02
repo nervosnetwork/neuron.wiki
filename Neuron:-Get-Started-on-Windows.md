@@ -6,7 +6,7 @@ Neuron is an official CKB wallet and an open source project on [github](https://
 
 * Install Git and open Git Bash
 
-Download Git for Windows on [Git-Downloads](https://git-scm.com/downloads)，double-click to install it and open Git Bash.
+Download Git for windows on [Git-Downloads](https://git-scm.com/downloads)，double-click to install it and open Git Bash.
 
 ## Install prerequisites
 
