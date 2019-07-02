@@ -2,7 +2,7 @@
 
 ## Preparations
 
-Neuron is an official CKB wallet and an open source project on [github](https://github.com/nervosnetwork/neuron), so it’s recommended that install [Git](https://git-scm.com/downloads) for Windows and the following steps are performed on Git Bash.
+Neuron is an official CKB wallet and an open source project on [github](https://github.com/nervosnetwork/neuron), so it’s recommended that install [Git](https://git-scm.com/downloads) for windows and the following steps are performed on Git Bash.
 
 * Install Git and open Git Bash
 
