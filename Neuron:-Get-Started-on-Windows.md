@@ -18,7 +18,7 @@ Download the latest version on [Download|Node.js](https://nodejs.org/en/download
 
 ### Install yarn
 
-Download the latest stable version on [install|Yarn](https://yarnpkg.com/zh-Hans/docs/install#windows-stable), double-click to install it, set the path and environment variables after installation.
+Download the latest stable version on [installation|Yarn](https://yarnpkg.com/en/docs/install#windows-stable), double-click to install it, set the path and environment variables after installation.
 
 ## Check out the code from GitHub
 
