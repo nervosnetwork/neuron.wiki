@@ -6,7 +6,7 @@ Neuron is an official CKB wallet and an open source project on [github](https://
 
 * Install Git and open Git Bash
 
-Download Git for windows on [Git-Downloads](https://git-scm.com/downloads)，double-click to install it and open Git Bash.
+Download Git for windows from [Git-Downloads](https://git-scm.com/downloads)，double-click to install it and open Git Bash.
 
 ## Install prerequisites
 
@@ -14,7 +14,7 @@ You will need `node >= 11` and `yarn >= 1.12` to build and run this Neuron.
 
 ### Install node 
 
-Download the latest version on [Download|Node.js](https://nodejs.org/en/download/current/), double-click to install it, set the path and environment variables after installation.
+Download the latest version from [Download|Node.js](https://nodejs.org/en/download/current/), double-click to install it, set the path and environment variables after installation.
 
 ### Install yarn
 
@@ -25,13 +25,13 @@ Download the latest stable version on [installation|Yarn](https://yarnpkg.com/en
 open Git Bash and clone source code from github.
 
 ```
-`$ git clone https://github.com/nervosnetwork/neuron.git
+$ git clone https://github.com/nervosnetwork/neuron.git
 $ cd neuron`
 ```
 
 ### Install Lerna
 
-Neuron project uses [lerna](https://github.com/lerna/lerna/) for packages management. It can be installed globally, or locally in the project.
+Neuron uses [lerna](https://github.com/lerna/lerna/) for packages management. It can be installed globally, or locally in the project.
 
 
 ```
