@@ -55,11 +55,10 @@ $ yarn bootstrap
 $ yarn start
 ```
 
-[Image: image.png]
 This command will start two tasks
 
-1. start `neuron-ui`, which works for the user interface.
-2. start `neuron-wallet`, works for the wallet functionality.
+1. start `neuron-ui`, which loads the user interface.
+2. start `neuron-wallet`, which provides the wallet functionality.
 
 They are also able to start independently:
 
