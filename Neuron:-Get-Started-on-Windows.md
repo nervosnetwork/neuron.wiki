@@ -10,7 +10,7 @@ Download Git for windows from [Git-Downloads](https://git-scm.com/downloads)，d
 
 ## Install prerequisites
 
-You will need `node >= 11` and `yarn >= 1.12` to build and run this Neuron.
+You will need `node >= 12` and `yarn >= 1.14` to build and run this Neuron.
 
 ### Install node 
 
@@ -26,7 +26,7 @@ open Git Bash and clone source code from github.
 
 ```
 $ git clone https://github.com/nervosnetwork/neuron.git
-$ cd neuron`
+$ cd neuron
 ```
 
 ### Install Lerna
